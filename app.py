@@ -101,12 +101,12 @@ def get_calories(user_query):
     avg_cal = total_cal / len(ingredient_list)
     return f"Avg {avg_cal:.0f} cal per 100g (breakdown: {', '.join(estimates[:2])}{'...' if len(estimates) > 2 else ''})"
 
-# Gemini client with fallback
+# Gemini client with fallback (hardcoded key for local/deploy testing)
 @st.cache_resource
 def get_model():
-    api_key = os.environ.get("GEMINI_API_KEY") or st.secrets.get("GEMINI_API_KEY")
+    api_key = "AIzaSyDO-QZbKSO1M3L6mqVBBaREulTVNKgPX0g"  # Hardcoded for testing—remove for production!
     if not api_key:
-        st.error("No Gemini API key found. Set GEMINI_API_KEY env var or in secrets.toml.")
+        st.error("No Gemini API key found.")
         return None
     genai.configure(api_key=api_key)
     return genai.GenerativeModel('gemini-2.5-flash')  # Stable model (October 2025)

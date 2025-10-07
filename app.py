@@ -189,4 +189,4 @@ with st.sidebar:
     st.header("About")
     st.write("**What it does:** Turns your fridge scraps into creative recipes with AI matching & generation.")
     st.write("**Tech:** Streamlit, Sentence Transformers for similarity, Google Gemini for recipes, TheMealDB API for dynamic data, Open Food Facts for nutrition.")
-    st.write("**GitHub:** [link to repo]")  # Update after deploy
+    st.write("**GitHub:** [https://github.com/Aayudesh-k/ingredient-whisperer-app.git]")  # Update after deploy

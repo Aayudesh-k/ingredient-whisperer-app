@@ -2,8 +2,6 @@
 
 An AI-powered recipe recommender that turns your fridge scraps into personalized, creative meals! Input pantry items (e.g., "potatoes, curry powder"), and the app dynamically fetches matching recipes from TheMealDB, ranks them using embeddings, generates custom twists with Google Gemini, provides nutrition breakdowns via Open Food Facts, and offers recipe-specific kitchen tips. Built as a quick ML prototype to showcase end-to-end AI integration—deployed in ~3 hours for resume impact.
 
-![Demo Screenshot](https://via.placeholder.com/800x400?text=Ingredient+Whisperer+Demo) <!-- Replace with real screenshot: Run app, capture, upload as demo.png -->
-
 ## Features
 - **Smart Input Validation**: Requires at least 2 comma-separated ingredients for relevant suggestions—avoids random results.
 - **Dynamic Recipe Matching**: Pulls real recipes from TheMealDB API based on your first ingredient, ranks top 3 by cosine similarity (Sentence Transformers embeddings).
@@ -28,7 +26,7 @@ Example: "paneer and potato" → "**Paneer Potato Curry Delight...** (Inspired b
 Stateless, API-driven—no databases for scalability.
 
 ## Live Demo
-[Try the App Live!](https://ingredient-whisperer-app-aayudesh-k.streamlit.app) – Input your ingredients and get instant magic!
+[Try the App Live!](https://ingredient-whisperer-aayudesh-k.streamlit.app/) – Input your ingredients and get instant magic!
 
 ## Setup & Run Locally
 1. **Clone the Repo**:
